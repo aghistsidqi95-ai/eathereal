@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demo Shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#">EATHEREAL.</a>
+   
+    <div class="header-right">
+
+  <!-- Instagram Gradient Icon -->
+  <a href="https://www.instagram.com/ghistsidqi_?igsh=MXhhb3BhYzdldWY1Nw==" target="_blank" class="icon-btn ig-btn">
+    <svg width="24" height="24" viewBox="0 0 24 24">
+      <defs>
+        <linearGradient id="igGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#405DE6"/>
+          <stop offset="30%" stop-color="#5851DB"/>
+          <stop offset="60%" stop-color="#C13584"/>
+          <stop offset="100%" stop-color="#E1306C"/>
+        </linearGradient>
+      </defs>
+
+      <rect x="2" y="2" width="20" height="20" rx="6" stroke="url(#igGradient)" stroke-width="2" fill="none"/>
+      <circle cx="12" cy="12" r="5" stroke="url(#igGradient)" stroke-width="2" fill="none"/>
+      <circle cx="17.3" cy="6.7" r="1.4" fill="url(#igGradient)"/>
+    </svg>
+  </a>
+
+</div>
+
+
+   <div class="header-right">
+      <button id="openCart" class="icon-btn">👜</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <div class="hero-text">
+      <h1>EATHEREAL — Real Streets, Real Style</h1>
+      <p>Starting from 2 item or more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT GRID -->
+<main class="container">
+  <section class="product-grid" id="productGrid">
+
+    <!-- Product Template (Generated via JS) -->
+
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p>© <span id="year"></span>EATHEREAL.</p>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div id="productModal" class="modal hidden">
+  <div class="modal-content">
+    <button class="close-modal" id="closeModal">×</button>
+    <img id="modalImg" class="modal-img" src="">
+    <h2 id="modalTitle"></h2>
+    <p id="modalPrice"></p>
+    <p id="modalDesc"></p>
+
+    <label>Quantity:</label>
+    <input type="number" id="modalQty" value="1" min="1">
+
+    <button id="addToCartBtn" class="btn">Add to Cart</button>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div id="cartDrawer" class="cart-drawer">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart" class="close-cart-btn">×</button>
+  </div>
+
+  <div id="cartItems" class="cart-items"></div>
+
+  <div class="cart-footer">
+    <p class="cart-total">Total: <span id="cartTotal">0</span></p>
+    <button class="btn checkout-btn">Checkout</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
